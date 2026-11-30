@@ -23,7 +23,7 @@ images:
     digest: sha256:8ee293fa38935fce08d4faa902bd67a3f3ceef349080af335725966d95d418ea
   - name: docker.io/smartappli/mage-api
     newName: docker.io/smartappli/mage-api
-    digest: sha256:0ff4502445e8c8446e01844c1feef03b6155c4ade8a10804dfaa980d0f79af4c
+    digest: sha256:ed2882fd4ab21cd1ebb15c2cda568b2a0f57f5399fc3585c0cf0c3459fc7b103
   - name: docker.io/smartappli/farm
     newName: docker.io/smartappli/farm
     digest: sha256:92a5ad573eeace61a6cf928cb3ec0597104a0ae4ac2aab9b07b18194984e8570
