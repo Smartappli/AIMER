@@ -26,4 +26,4 @@ images:
     digest: sha256:ed2882fd4ab21cd1ebb15c2cda568b2a0f57f5399fc3585c0cf0c3459fc7b103
   - name: docker.io/smartappli/farm
     newName: docker.io/smartappli/farm
-    digest: sha256:81e1e9ef34851e9e23d45ba1e9d8835df46265cfe22ec00a4e9f244bf1f301d4
+    digest: sha256:6c3d99ff88038e590de242471f1fa5ef0c7e2fdc70a30a6ddecf02cf5da7dcc4
