@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Development continues in [AIMER 2027](https://github.com/Smartappli/AIMER_2027). This repository preserves the original AIMER workspace for reference.
+
 # AIMER Workspace
 
 AIMER is a Python monorepo that groups three complementary projects behind a
